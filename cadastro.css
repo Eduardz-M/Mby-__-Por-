@@ -1,0 +1,182 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Helvetica, sans-serif;
+  color: #323232;
+  border: none;
+}
+
+.logo, img{
+    width: 600px;
+}
+
+input, label {
+  display: flex;
+  outline: none;
+  width: 100%;
+}
+
+a {
+  color: #3e5f19;
+}
+
+body {
+    display: flex;
+    justify-content: space-around;
+    margin: 250px;
+  padding-top: 5vh;
+  background-color:#A3B18A;
+  background-size: cover;
+  background-position-y: -150px;
+}
+
+/* form */
+#main-container {
+  width: 500px;
+  height: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: #FFF;
+  border-radius: 10px;
+  padding: 25px;
+}
+
+#main-container {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 1.6rem;
+}
+
+h1{
+  display: flex;
+  justify-content: space-between;
+   margin-bottom: 25px;
+  font-size: 1.6rem;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.full-box {
+  flex: 1 1 100%;
+  position: relative;
+}
+
+.half-box {
+  flex: 1 1 45%;
+  position: relative;
+}
+
+.spacing {
+  margin-right: 2.5%;
+}
+
+label {
+  font-weight: bold;
+  font-size: .8rem;
+}
+
+input {
+  border-bottom: 2px solid #323232;
+  padding: 10px;
+  font-size: .9rem;
+  margin-bottom: 40px;
+}
+
+input:focus {
+  border-color: #4fde44;
+}
+
+input[type="submit"] {
+  background-color: #FAEDCD;
+  color: #FFF;
+  border: none;
+  border-radius: 10px;
+  height: 40px;
+  cursor: pointer;
+}
+
+#agreement {
+  margin-right: 5px;
+}
+
+#agreement, #agreement-label {
+  display: inline-block;
+  width: auto;
+}
+
+.error-validation {
+  color: #ff1a1a;
+  position: absolute;
+  bottom: 18px;
+  top: 57px;
+  font-size: 12px;
+}
+
+.half-box .error-validation {
+  bottom: 8px;
+}
+
+.template {
+  display: none;
+}
+
+h6{
+  text-align: center;
+}
+
+
+@media (max-width: 600px) {
+  .logo, img {
+    width: 100%;
+    max-width: 300px; /* reduz o tamanho da logo/imagem em celular */
+  }
+
+  body {
+    flex-direction: column;
+    margin: 20px;
+    padding-top: 3vh;
+    justify-content: center;
+  }
+
+  #main-container {
+    width: 100%;
+    height: auto;
+    margin: 20px auto;
+    padding: 15px;
+    font-size: 1.2rem;
+  }
+
+  h1 {
+    flex-direction: column;
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+  }
+
+  form {
+    flex-direction: column;
+  }
+
+  .full-box, .half-box {
+    flex: 1 1 100%;
+    margin-right: 0;
+  }
+
+  input, label {
+    width: 100%;
+  }
+
+  input {
+    font-size: 1rem;
+    margin-bottom: 25px;
+  }
+
+  input[type="submit"] {
+    height: 45px;
+    font-size: 1rem;
+  }
+}

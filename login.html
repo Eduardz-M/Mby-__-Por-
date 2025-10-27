@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="login.css"> 
+  <title>Login</title>
+</head>
+<body>
+  <div class="logo">
+      <a href="pagina_inicial.html"><img src="logo.png " alt="Logo Mbya Pora"></a>
+    </div>
+    <div id="main-container">
+      <h1>Login</h1>
+    <form id="register-form" action="">
+      <div class="full-box">
+        <label for="email">Usuário</label>
+        <input type="email" name="email" id="email" placeholder="Digite seu e-mail" data-min-length="2" data-email-validate>
+      </div>
+      <div class="half-box spacing">
+        <label for="lastname">Senha</label>
+        <input type="password" name="password" id="password" placeholder="Digite sua senha" data-password-validate data-required>
+      </div>
+      <div class="full-box">
+        <input id="btn-submit" type="submit" value="Entrar">
+      </div>
+    </form> 
+    <a href="cadastro.html"><h6>Não tem uma conta?Click aqui!</h6></a>
+  </div>
+  <p class="error-validation template"></p>
+  <script src="cadastro-e-login.js"></script>
+</body>
+</html>
+
+
+

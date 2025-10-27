@@ -1,0 +1,288 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* /////////////////////////////// HEADER//////////////////////// */
+
+.logo{
+  width: 80px;
+  /* height: 150px; */
+}
+
+.search{
+  width: 600px;
+  padding: 10px;
+  border-radius: 14px;
+  background-color: #FAEDCD;
+}
+
+.menu, ul{
+  background-color: #F5EFC8;
+  height: 45px;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;          
+  gap: 20px;            
+  list-style: none;       
+  padding: 0;             
+  margin: 0;    
+  text-decoration: none; 
+  align-items: center;  
+}
+
+.topbar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100px;
+  background-color: #FEFAE0;
+  padding: 10px;
+}
+
+.icons{
+  display: grid;
+  grid-template-columns: 1fr 1fr ;
+  place-items: center;
+}
+
+.carrinho{
+  height: 18px;
+  width: 25px;
+  display: grid;
+}
+
+.truck{
+  height: 20px;
+  width: 30px;
+}
+
+/* ///////////////////// HEADER ///////////////////////////// */
+
+.img img {
+  width: 700px;  
+  height: auto;  
+  display: block;
+  margin: 20px auto;
+}
+
+
+.filtro {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 15px;
+  background-color: #FEFAE0;
+  padding: 15px 20px;
+  border-radius: 10px;
+  margin: 20px auto;
+  max-width: 1200px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.filtro h3 {
+  flex-basis: 100%;
+  margin-bottom: 10px;
+  color: rgb(56, 118, 31);
+}
+
+.filtro label {
+  display: flex;
+  flex-direction: column;
+  font-weight: bold;
+  color: #384b1f;
+  font-size: 14px;
+}
+
+.filtro input {
+  margin-top: 5px;
+  padding: 7px 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.filtro button {
+  background-color: rgb(56, 118, 31);
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.filtro button:hover {
+  background-color: #789e4c;
+}
+
+
+
+.container-catalogo {
+  max-width: 1200px;
+  margin: 0 auto; 
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px; 
+}
+
+.container-produtos {
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+  flex-wrap: wrap; 
+  margin-top: 100px;
+}
+
+.produto {
+  width: 200px;
+  height: auto;
+}
+
+footer {
+  background: #BC6C25;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+}
+
+footer a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-left: 5px;
+}
+
+
+p{
+  color: white;
+}
+
+a{
+  text-decoration: none;
+}
+
+h4{
+  color: black;
+}
+
+.preco-original {
+  color: red;
+  text-decoration: line-through;
+  margin-right: 10px;
+  font-weight: normal;
+  font-size: 0.9rem;
+}
+
+.preco-promocional {
+  color: #323232;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+/* =====================  MEDIA QUERY - CELULAR  ===================== */
+@media (max-width: 768px) {
+
+  /* HEADER */
+  .topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;        
+    padding: 5px 10px;
+  }
+
+  .logo {
+    width: 55px;            
+  }
+
+  .search {
+    width: 250px;            
+    padding: 6px;
+    font-size: 12px;
+    border-radius: 10px;
+  }
+
+  .icons {
+    grid-template-columns: repeat(2, auto);
+    gap: 6px;
+  }
+
+  .icons a {
+    font-size: 12px;
+  }
+
+  .carrinho {
+    width: 20px;
+    height: 15px;
+  }
+
+  .truck {
+    width: 25px;
+    height: 18px;
+  }
+
+  /* MENU */
+  .menu, ul {
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+    height: 35px;
+  }
+
+  .menu h4 {
+    font-size: 11px;      
+  }
+
+  /* IMAGEM PRINCIPAL */
+  .img img {
+    width: 85%;
+    height: auto;
+    margin: 15px auto;
+  }
+
+  /* FILTRO */
+  .filtro {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: nowrap;
+  }
+
+  .filtro h3,
+  .filtro h4 {
+    font-size: 12px;
+  }
+
+  /* CATÁLOGO */
+  .container-catalogo {
+    padding: 10px;
+    gap: 10px;
+  }
+
+  .container-produtos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    justify-items: center;
+    margin-top: 40px;
+  }
+
+  .produto {
+    width: 100%;
+    max-width: 150px;
+    height: auto;
+  }
+
+  h6, h5 {
+    text-align: center;
+    font-size: 13px;
+  }
+
+}
